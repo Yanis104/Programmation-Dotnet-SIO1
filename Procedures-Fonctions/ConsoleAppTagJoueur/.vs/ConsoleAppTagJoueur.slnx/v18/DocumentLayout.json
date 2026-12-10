@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ylassaoui\\Documents\\TP\\Programmation-Dotnet-SIO1\\Procedures-Fonctions\\ConsoleAppTagJoueur\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{61649C81-B230-4293-9268-DC8760D4B696}|ConsoleAppTagJoueur\\ConsoleAppTagJoueur.csproj|c:\\users\\ylassaoui\\documents\\tp\\programmation-dotnet-sio1\\procedures-fonctions\\consoleapptagjoueur\\consoleapptagjoueur\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61649C81-B230-4293-9268-DC8760D4B696}|ConsoleAppTagJoueur\\ConsoleAppTagJoueur.csproj|solutionrelative:consoleapptagjoueur\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ylassaoui\\Documents\\TP\\Programmation-Dotnet-SIO1\\Procedures-Fonctions\\ConsoleAppTagJoueur\\ConsoleAppTagJoueur\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleAppTagJoueur\\Program.cs",
+              "ToolTip": "C:\\Users\\ylassaoui\\Documents\\TP\\Programmation-Dotnet-SIO1\\Procedures-Fonctions\\ConsoleAppTagJoueur\\ConsoleAppTagJoueur\\Program.cs",
+              "RelativeToolTip": "ConsoleAppTagJoueur\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T12:54:30.842Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
