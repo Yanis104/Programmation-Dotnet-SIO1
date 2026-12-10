@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ylassaoui\\Documents\\TP\\Programmation-Dotnet-SIO1\\Procedures-Fonctions\\ConsoleAppAfficherBlason\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7FC531DB-AF64-47AE-BD52-DC8475F3301F}|ConsoleAppAfficherBlason\\ConsoleAppAfficherBlason.csproj|c:\\users\\ylassaoui\\documents\\tp\\programmation-dotnet-sio1\\procedures-fonctions\\consoleappafficherblason\\consoleappafficherblason\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FC531DB-AF64-47AE-BD52-DC8475F3301F}|ConsoleAppAfficherBlason\\ConsoleAppAfficherBlason.csproj|solutionrelative:consoleappafficherblason\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ylassaoui\\Documents\\TP\\Programmation-Dotnet-SIO1\\Procedures-Fonctions\\ConsoleAppAfficherBlason\\ConsoleAppAfficherBlason\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleAppAfficherBlason\\Program.cs",
+              "ToolTip": "C:\\Users\\ylassaoui\\Documents\\TP\\Programmation-Dotnet-SIO1\\Procedures-Fonctions\\ConsoleAppAfficherBlason\\ConsoleAppAfficherBlason\\Program.cs*",
+              "RelativeToolTip": "ConsoleAppAfficherBlason\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T13:25:34.021Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
